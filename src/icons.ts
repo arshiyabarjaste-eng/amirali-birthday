@@ -1,0 +1,26 @@
+const paths: Record<string, string> = {
+  lock: '<rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/>',
+  chevron: '<path d="m9 5 7 7-7 7"/>',
+  star: '<path d="m12 2 2.5 6.8L22 9l-5.7 4.6 1.9 7.4-6.2-4.2L5.8 21l1.9-7.4L2 9l7.5-.2L12 2Z"/>',
+  arrow: '<path d="M19 12H5m6-6-6 6 6 6"/>',
+  camera: '<path d="M14 4h-4L8 7H4a2 2 0 0 0-2 2v10h20V9a2 2 0 0 0-2-2h-4l-2-3Z"/><circle cx="12" cy="13" r="4"/>',
+  rotate: '<path d="M20 10a8 8 0 1 0-1 8M20 3v7h-7"/>',
+  undo: '<path d="M8 4 3 9l5 5M3 9h11a6 6 0 0 1 0 12h-3"/>',
+  reset: '<path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/>',
+  sound: '<path d="m11 4-6 5H2v6h3l6 5V4Zm4 4a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',
+  muted: '<path d="m11 4-6 5H2v6h3l6 5V4Zm5 5 6 6m0-6-6 6"/>',
+  help: '<circle cx="12" cy="12" r="10"/><path d="M9.5 8a2.5 2.5 0 1 1 4 2L12 11v3m0 3h.01"/>',
+  drop: '<path d="M12 2C9 7 4 11 4 15a8 8 0 0 0 16 0c0-4-5-8-8-13Z"/><path d="M8 15a4 4 0 0 0 4 4"/>',
+  cream: '<path d="M5 20h14l1-4H4l1 4ZM7 15c-4-4 7-4 4-7-1-1 1-2 1-5 6 4 0 6 4 8 3 1 3 3 1 4"/>',
+  sprinkles: '<path d="m4 5 3 3m8-5 1 4m5 5-4 1M9 12l-2 4m5 2 3 3M3 22l2-2m9-10 2 2"/>',
+  polish: '<path d="M9 2h6v7H9zM7 12h10l2 9H5l2-9Zm5-3v3"/>',
+  check: '<path d="m5 12 4 4L19 6"/>',
+  close: '<path d="m6 6 12 12M18 6 6 18"/>',
+  download: '<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',
+  share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-4M9 14l6 4"/>',
+  heart: '<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>',
+  hand: '<path d="M8 13V5a2 2 0 0 1 4 0v6-8a2 2 0 0 1 4 0v9-6a2 2 0 0 1 4 0v9c0 5-3 7-7 7-3 0-5-2-7-4l-3-4c-2-3 1-5 3-3l2 2Z"/>',
+  gift: '<path d="M3 9h18v5H3zm2 5v8h14v-8M12 9v13M12 9H7a3 3 0 1 1 3-3l2 3Zm0 0h5a3 3 0 1 0-3-3l-2 3Z"/>',
+};
+
+export const icon = (name: string, className = '') => `<svg class="icon ${className}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] ?? paths.star}</svg>`;
